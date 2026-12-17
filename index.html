@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuwagaba Gilbert Mpuga | IT Infrastructure &amp; Service Operations</title>
+<meta name="description" content="Personal website of Nuwagaba Gilbert Mpuga, an IT infrastructure and service operations professional in Kampala, Uganda with 15+ years of experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f4f3; --surface:#ffffff; --ink:#1b2a33; --muted:#566871;
+  --line:#d5dcdf; --accent:#0f6e8c; --accent-ink:#ffffff; --ok:#2e8b57;
+  --head:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#10191e; --surface:#172229; --ink:#e6edf0; --muted:#9fb0b8;
+    --line:#2a3a43; --accent:#5cc0de; --accent-ink:#0b1418; --ok:#4cc38a; color-scheme:dark;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0}
+
+/* header */
+header.site{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font-family:var(--head);font-weight:700;text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.97rem}
+nav a:hover{color:var(--accent)}
+
+/* hero */
+.hero{padding:4rem 0 3rem}
+.hero .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:2.5rem;align-items:start}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.6rem);font-weight:700;letter-spacing:-.02em}
+.hero .role{font-family:var(--head);font-size:1.25rem;color:var(--accent);margin:.7rem 0 1.1rem;font-weight:500}
+.hero p.lead{max-width:34rem;margin:0 0 1.6rem;color:var(--muted)}
+.btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.65rem 1.15rem;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+.btn:hover{filter:brightness(1.08)}
+
+/* status board: the memorable element */
+.board{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.board .top{display:flex;align-items:center;gap:.6rem;padding:.85rem 1.1rem;border-bottom:1px solid var(--line);font-weight:600}
+.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--ok);flex:none;box-shadow:0 0 0 0 var(--ok);animation:ping 2.4s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 55%,transparent)}70%,100%{box-shadow:0 0 0 .6rem transparent}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+.board dl{margin:0}
+.board .row{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 1.1rem;border-bottom:1px solid var(--line)}
+.board .row:last-child{border-bottom:0}
+.board dt{color:var(--muted)}
+.board dd{margin:0;font-weight:600;text-align:right}
+
+/* sections */
+section{padding:3rem 0;border-top:1px solid var(--line)}
+section h2{font-size:1.9rem;margin-bottom:1.4rem}
+.about p{max-width:42rem;margin:0 0 1rem}
+
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1rem 1.15rem}
+.skill h3{font-size:1.05rem;margin-bottom:.35rem}
+.skill p{margin:0;color:var(--muted);font-size:.98rem}
+
+/* experience: a real sequence, so a timeline fits */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--line)}
+.job{position:relative;padding:0 0 2.1rem}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:calc(-1.4rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job.now::before{background:var(--ok);border-color:var(--ok)}
+.job h3{font-size:1.2rem}
+.job .meta{color:var(--muted);margin:.15rem 0 .6rem;font-size:.98rem}
+.job ul{margin:0;padding-left:1.1rem;max-width:46rem}
+.job li{margin-bottom:.35rem}
+
+.edu{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.edu div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1rem 1.15rem}
+.edu strong{display:block;font-family:var(--head)}
+.edu span{color:var(--muted);font-size:.97rem}
+
+ul.plain{margin:0;padding-left:1.1rem;max-width:46rem}
+ul.plain li{margin-bottom:.45rem}
+
+.contact p{max-width:38rem;margin:0 0 1.2rem}
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.93rem}
+
+@media (max-width:760px){
+  .hero{padding:2.5rem 0 2rem}
+  .hero .grid,.skills,.edu{grid-template-columns:1fr}
+  nav ul{gap:.8rem}
+  header.site .wrap{flex-direction:column;align-items:flex-start;gap:.4rem}
+  header.site{position:static}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">Gilbert Mpuga</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap grid">
+      <div>
+        <h1>Nuwagaba Gilbert Mpuga</h1>
+        <p class="role">IT infrastructure &amp; service operations professional</p>
+        <p class="lead">I keep networks, servers and business applications running. For over 15 years I have handled incidents, changes and security monitoring for internet providers, major projects and enterprise clients in Uganda.</p>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="#experience">See my experience</a>
+        </div>
+      </div>
+
+      <aside class="board" aria-label="Profile at a glance">
+        <div class="top"><span class="dot" aria-hidden="true"></span> Open to application support roles</div>
+        <dl>
+          <div class="row"><dt>Current role</dt><dd>NOC Engineer, SprintUG Ltd</dd></div>
+          <div class="row"><dt>Based in</dt><dd>Kampala, Uganda</dd></div>
+          <div class="row"><dt>Experience</dt><dd>15+ years</dd></div>
+          <div class="row"><dt>Certified</dt><dd>ISACA Certified in Cybersecurity</dd></div>
+          <div class="row"><dt>Target systems</dt><dd>Core banking, e.g. Temenos T24</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>I am an IT professional with a record of managing IT service operations, supervising technical teams and supporting enterprise applications. My work spans incident and change management, Oracle SQL, Unix/Linux and network security.</p>
+      <p>I started in PC repair and teaching, moved through customer care and technical support at internet providers, led telecom installation teams on the Tilenga oil project, and now work in a 24/7 network operations centre. That path gives me a practical view of how systems fail and how to get them working again quickly.</p>
+      <p>I am looking to apply this experience to application support for core banking platforms such as Temenos T24.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill"><h3>IT service management</h3><p>Incident and change management, service desk operations, SLA monitoring, ITSM tooling.</p></div>
+        <div class="skill"><h3>Enterprise and banking systems</h3><p>ERP and enterprise application support, system parameterisation, EOD/EOM/EOY processing, banking APIs.</p></div>
+        <div class="skill"><h3>Databases and programming</h3><p>Oracle SQL, Microsoft SQL Server, Python, Java, C#, Power BI.</p></div>
+        <div class="skill"><h3>Systems administration</h3><p>Windows Server (2003 to 2022), Unix/Linux (Ubuntu, RedHat, OpenSuse, Solaris), Mac OSX, Active Directory, Group Policy, Exchange, SharePoint.</p></div>
+        <div class="skill"><h3>Networking and security</h3><p>Cisco and Junos routers and switches, TCP/IP, LAN/WLAN/WAN, VPN, firewalls, IDS/IPS, SIEM, disaster recovery.</p></div>
+        <div class="skill"><h3>Virtualisation and leadership</h3><p>VMware vSphere, Hyper-V, VirtualBox. Technical team supervision, end-user training, cross-functional collaboration.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="timeline">
+
+        <li class="job now">
+          <h3>NOC Engineer</h3>
+          <p class="meta">SprintUG Ltd, January 2024 to present</p>
+          <ul>
+            <li>Monitor networks, servers and critical systems with SolarWinds, PRTG and Nagios to sustain 99.9% uptime, with 24/7 support and escalation.</li>
+            <li>Respond to incidents and alerts, perform root cause analysis, and resolve tickets within SLA.</li>
+            <li>Analyse logs with SIEM tools to detect anomalies and respond to security incidents.</li>
+            <li>Manage firewall rules, IDS/IPS and access control lists, and deploy patches to harden systems.</li>
+            <li>Run encrypted backup and recovery procedures, and produce daily, weekly and monthly reports for management.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <h3>Supervisor, Telecom Site Installation</h3>
+          <p class="meta">Tilenga Oil Project, Karmod Beta Joint Venture, October 2022 to 2024</p>
+          <ul>
+            <li>Supervised teams installing IT and telecom infrastructure across multiple construction sites.</li>
+            <li>Managed LAN/WLAN deployment, including fibre optic cabling, racks and patch panels.</li>
+            <li>Led quality control inspections and resolved communication faults to keep operations running.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <h3>IT Support / Customer Care Technical Support</h3>
+          <p class="meta">Smile Communications Uganda, August 2012 to August 2022</p>
+          <ul>
+            <li>Logged, tracked and escalated 500+ incidents a month in ERP software, coordinating changes with the NOC.</li>
+            <li>Advised corporate clients on connectivity and LAN design, and installed and troubleshot Cisco routers, Junos devices and firewalls.</li>
+            <li>Managed Active Directory, including Domain Controllers, forest trusts and Group Policies.</li>
+            <li>Designed and deployed disaster recovery solutions for critical LAN/WLAN infrastructure.</li>
+            <li>Trained staff and clients, and kept technical design documentation on the company intranet.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <h3>Call Center Agent, Customer Care</h3>
+          <p class="meta">Foris Telecom, June 2011 to August 2012</p>
+          <ul>
+            <li>Processed orders and queries in the ERP/database system and gave first-line technical support.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <h3>Computer Teacher</h3>
+          <p class="meta">Naddunga Senior Secondary School, Mukono, January 2010 to May 2011</p>
+          <ul>
+            <li>Developed and taught a computer skills curriculum and maintained the computer laboratory.</li>
+          </ul>
+        </li>
+
+        <li class="job">
+          <h3>PC System Technician</h3>
+          <p class="meta">Uganda Green Computers Ltd, March 2008 to December 2009</p>
+          <ul>
+            <li>Diagnosed and repaired hardware and software faults, configured LANs and managed antivirus and backups.</li>
+          </ul>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="edu">
+        <div><strong>Postgraduate Diploma in Information Systems</strong><span>Makerere University, Kampala. Dissertation presentation pending.</span></div>
+        <div><strong>Bachelor of Business Computing</strong><span>Makerere University, Kampala, 2002 to 2008</span></div>
+        <div><strong>Uganda Advanced Certificate of Education</strong><span>Lubiiri Senior Secondary School, 2000 to 2001</span></div>
+        <div><strong>Uganda Certificate of Education</strong><span>Ntare School, 1996 to 1999</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="wrap">
+      <h2>Certifications and training</h2>
+      <ul class="plain">
+        <li>Certified in Cybersecurity (CC), ISACA, with a cybersecurity internship at Networkwalks Technologies, 2026</li>
+        <li>Kubernetes and Cloud Native Essentials (LFS250), The Linux Foundation, 2025</li>
+        <li>Routing Fundamentals, IPv6 Fundamentals and IPv6 Overview, APNIC Academy, 2025 to 2026</li>
+        <li>East Africa’s New Fraud &amp; Compliance Reality (webinar), Sumsub, 2026</li>
+        <li>SQL Database Management, Alison, and Business Process Outsourcing: IT Help-Desk Operations</li>
+        <li>Tilenga EPSCC Project: JHEA, WMS (McDermott) and HSSE (Karmod Beta)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>I am based in Kampala and open to application support and IT operations roles. Send me an email and I will reply as soon as I can.</p>
+      <a class="btn primary" href="mailto:nugibm@gmail.com">nugibm@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Nuwagaba Gilbert Mpuga. Kampala, Uganda.</div>
+</footer>
+
+</body>
+</html>
